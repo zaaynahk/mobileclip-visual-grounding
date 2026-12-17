@@ -1,0 +1,901 @@
+candidate_id,image_id,error_type,split,model,correct_score,negative_score,margin,correct_prediction
+replace_rel_655,104782,spatial,train,Baseline,0.19935027,0.19426519,0.005085081,True
+replace_att_282,476415,attribute,train,Baseline,0.20375186,0.21219009,-0.00843823,False
+replace_att_451,545826,attribute,train,Baseline,0.22618827,0.21666563,0.009522647,True
+replace_rel_381,144784,spatial,train,Baseline,0.28519145,0.28648305,-0.0012916028,False
+replace_att_233,357978,attribute,train,Baseline,0.3175009,0.2983507,0.019150198,True
+replace_rel_1020,286994,spatial,train,Baseline,0.28377235,0.28214765,0.0016247034,True
+replace_rel_191,279541,spatial,train,Baseline,0.26999632,0.26874018,0.0012561381,True
+replace_att_60,551439,attribute,train,Baseline,0.29833677,0.25879046,0.03954631,True
+replace_rel_409,311303,spatial,train,Baseline,0.31168962,0.30647796,0.0052116513,True
+replace_att_554,58636,attribute,train,Baseline,0.31762302,0.3115474,0.0060756207,True
+replace_rel_343,115898,spatial,train,Baseline,0.284565,0.28862295,-0.004057944,False
+replace_rel_432,109916,spatial,train,Baseline,0.30794248,0.30026948,0.0076729953,True
+replace_att_718,785,attribute,train,Baseline,0.3054873,0.2775182,0.027969092,True
+replace_att_237,384350,attribute,train,Baseline,0.2607857,0.22700864,0.033777058,True
+replace_att_171,166391,attribute,train,Baseline,0.29268274,0.2650272,0.027655542,True
+replace_att_657,227765,attribute,train,Baseline,0.25053146,0.24290556,0.0076259077,True
+replace_att_465,203317,attribute,train,Baseline,0.30617702,0.29681188,0.009365141,True
+replace_att_564,105014,attribute,train,Baseline,0.22512099,0.21443325,0.010687739,True
+replace_rel_1381,121031,spatial,train,Baseline,0.32962725,0.3237295,0.0058977604,True
+replace_rel_643,366141,spatial,train,Baseline,0.16772926,0.17140895,-0.0036796927,False
+replace_rel_1123,520264,spatial,train,Baseline,0.30931675,0.30984828,-0.0005315244,False
+replace_att_515,336309,attribute,train,Baseline,0.29053023,0.2695824,0.020947844,True
+replace_rel_922,331817,spatial,train,Baseline,0.22224854,0.21349576,0.008752778,True
+replace_rel_443,371677,spatial,train,Baseline,0.22255781,0.22245267,0.00010514259,True
+replace_rel_1141,56344,spatial,train,Baseline,0.29813617,0.29708064,0.0010555387,True
+replace_rel_23,352584,spatial,train,Baseline,0.28496763,0.28813326,-0.0031656325,False
+replace_att_375,163057,attribute,train,Baseline,0.31362188,0.30453148,0.009090394,True
+replace_att_205,361268,attribute,train,Baseline,0.25834042,0.24881108,0.009529337,True
+replace_att_715,10977,attribute,train,Baseline,0.27131817,0.22324117,0.048077002,True
+replace_rel_141,127955,spatial,train,Baseline,0.29702148,0.29701868,2.8014183e-06,True
+replace_att_467,580757,attribute,train,Baseline,0.3167904,0.24699938,0.06979102,True
+replace_rel_1143,318080,spatial,train,Baseline,0.2848509,0.28853357,-0.003682673,False
+replace_att_110,430875,attribute,train,Baseline,0.32370347,0.2869538,0.03674966,True
+replace_att_16,446522,attribute,train,Baseline,0.317181,0.3113897,0.0057912767,True
+replace_rel_10,398237,spatial,train,Baseline,0.26661372,0.2614123,0.005201429,True
+replace_att_719,560266,attribute,train,Baseline,0.29006827,0.2363973,0.053670973,True
+replace_rel_79,368940,spatial,train,Baseline,0.2678954,0.26576954,0.0021258593,True
+replace_rel_624,184791,spatial,train,Baseline,0.2880651,0.29306808,-0.0050029755,False
+replace_rel_390,151662,spatial,train,Baseline,0.2938881,0.2980855,-0.0041974187,False
+replace_rel_1111,118921,spatial,train,Baseline,0.28118855,0.28031933,0.00086921453,True
+replace_att_491,191013,attribute,train,Baseline,0.2751404,0.24961782,0.02552259,True
+replace_rel_368,126226,spatial,train,Baseline,0.3055091,0.30957407,-0.004064977,False
+replace_att_371,165257,attribute,train,Baseline,0.26403677,0.23210259,0.031934187,True
+replace_att_631,472046,attribute,train,Baseline,0.21553783,0.21055424,0.004983589,True
+replace_att_146,260470,attribute,train,Baseline,0.25464225,0.24762274,0.007019505,True
+replace_rel_1233,17436,spatial,train,Baseline,0.2557093,0.2332479,0.022461385,True
+replace_att_112,579818,attribute,train,Baseline,0.2523913,0.22711904,0.025272265,True
+replace_att_444,452122,attribute,train,Baseline,0.268265,0.23789823,0.030366778,True
+replace_rel_868,284282,spatial,train,Baseline,0.29394844,0.28844815,0.005500287,True
+replace_rel_269,410428,spatial,train,Baseline,0.28441894,0.29134488,-0.0069259405,False
+replace_rel_678,409475,spatial,train,Baseline,0.29767618,0.29531547,0.0023607016,True
+replace_rel_924,341719,spatial,train,Baseline,0.21804847,0.22050425,-0.0024557859,False
+replace_att_231,95843,attribute,train,Baseline,0.28327265,0.2298925,0.053380147,True
+replace_rel_1034,205542,spatial,train,Baseline,0.29019997,0.2811299,0.009070069,True
+replace_rel_1367,181859,spatial,train,Baseline,0.31341162,0.3035547,0.0098569095,True
+replace_rel_1224,370042,spatial,train,Baseline,0.276072,0.23692632,0.03914568,True
+replace_att_64,153299,spatial,train,Baseline,0.29552838,0.293816,0.0017123818,True
+replace_att_77,578489,attribute,train,Baseline,0.32685408,0.32144976,0.0054043233,True
+replace_att_513,225532,attribute,train,Baseline,0.24328308,0.23794593,0.005337149,True
+replace_att_501,501523,attribute,train,Baseline,0.34462607,0.2728776,0.071748465,True
+replace_att_703,96493,attribute,train,Baseline,0.2818886,0.27807614,0.003812462,True
+replace_att_167,443303,attribute,train,Baseline,0.3389646,0.2855383,0.053426325,True
+replace_rel_1291,134882,spatial,train,Baseline,0.32509932,0.32244456,0.002654761,True
+replace_att_460,33638,attribute,train,Baseline,0.25317955,0.26122782,-0.008048266,False
+replace_att_209,111951,attribute,train,Baseline,0.17980434,0.17501625,0.004788086,True
+replace_rel_1110,25560,spatial,train,Baseline,0.33281896,0.32863253,0.0041864216,True
+replace_rel_1016,64462,spatial,train,Baseline,0.29855022,0.29794702,0.000603199,True
+replace_att_751,16228,attribute,train,Baseline,0.31575784,0.30304986,0.0127079785,True
+replace_rel_515,100582,spatial,train,Baseline,0.23442887,0.2210611,0.013367772,True
+replace_att_187,274687,attribute,train,Baseline,0.30081892,0.24087341,0.05994551,True
+replace_att_30,456394,attribute,train,Baseline,0.2681863,0.22306375,0.04512255,True
+replace_att_83,281447,attribute,train,Baseline,0.25518698,0.22155383,0.033633143,True
+replace_att_464,251065,attribute,train,Baseline,0.27018103,0.23849373,0.031687304,True
+replace_att_142,168458,attribute,train,Baseline,0.36204377,0.33486515,0.027178615,True
+replace_att_169,544519,attribute,train,Baseline,0.30791327,0.28931925,0.018594027,True
+replace_att_229,284991,attribute,train,Baseline,0.32609934,0.2591947,0.066904634,True
+replace_rel_1064,530854,spatial,train,Baseline,0.27119493,0.27036747,0.0008274615,True
+replace_att_458,334006,attribute,train,Baseline,0.27826548,0.2351056,0.043159872,True
+replace_att_717,485802,attribute,train,Baseline,0.29772252,0.27002305,0.02769947,True
+replace_att_321,232563,attribute,train,Baseline,0.3068232,0.27088085,0.035942346,True
+replace_rel_527,562121,spatial,train,Baseline,0.29597357,0.29774687,-0.0017732978,False
+replace_rel_464,379800,spatial,train,Baseline,0.28829503,0.28909624,-0.00080120564,False
+replace_att_387,21167,attribute,train,Baseline,0.21696341,0.21143664,0.005526766,True
+replace_rel_1266,21503,spatial,train,Baseline,0.19276665,0.208364,-0.015597343,False
+replace_rel_519,378605,spatial,train,Baseline,0.291883,0.28389668,0.007986307,True
+replace_rel_299,370677,spatial,train,Baseline,0.31557027,0.30953693,0.006033331,True
+replace_att_116,177935,attribute,train,Baseline,0.27539214,0.23699996,0.038392186,True
+replace_att_661,559842,attribute,train,Baseline,0.27624807,0.23220916,0.044038907,True
+replace_att_56,67180,attribute,train,Baseline,0.2724799,0.28710553,-0.014625639,False
+replace_att_546,268996,attribute,train,Baseline,0.2782116,0.23958836,0.03862323,True
+replace_rel_209,253742,spatial,train,Baseline,0.36324668,0.35704562,0.0062010586,True
+replace_rel_427,153529,spatial,train,Baseline,0.27624282,0.2805399,-0.0042970777,False
+replace_att_219,300842,attribute,train,Baseline,0.32639158,0.2863074,0.040084183,True
+replace_rel_579,561366,spatial,train,Baseline,0.3182139,0.3181921,2.18153e-05,True
+replace_att_337,189436,attribute,train,Baseline,0.30205473,0.27166897,0.030385762,True
+replace_rel_380,481404,spatial,train,Baseline,0.2273263,0.18270907,0.044617236,True
+replace_rel_644,39551,spatial,train,Baseline,0.25657117,0.2550797,0.001491487,True
+replace_rel_1174,94336,spatial,train,Baseline,0.31026602,0.30362338,0.0066426396,True
+replace_rel_996,232489,spatial,train,Baseline,0.28191867,0.28031594,0.0016027391,True
+replace_att_266,232684,attribute,train,Baseline,0.3019735,0.28529686,0.016676635,True
+replace_att_386,236784,attribute,train,Baseline,0.3075526,0.28148475,0.026067853,True
+replace_att_124,155179,attribute,train,Baseline,0.25719738,0.22362079,0.033576593,True
+replace_rel_257,405249,spatial,train,Baseline,0.27435687,0.27640983,-0.0020529628,False
+replace_rel_1099,314182,spatial,train,Baseline,0.23129651,0.23583841,-0.0045419037,False
+replace_att_11,512194,attribute,train,Baseline,0.27928075,0.26212326,0.017157495,True
+replace_rel_1335,474167,spatial,train,Baseline,0.25278524,0.25803158,-0.005246341,False
+replace_rel_177,226130,spatial,train,Baseline,0.25180733,0.25663355,-0.004826218,False
+replace_att_29,102356,attribute,train,Baseline,0.32381895,0.26503134,0.058787614,True
+replace_rel_856,414034,spatial,train,Baseline,0.3013263,0.2928954,0.008430898,True
+replace_rel_1165,9483,spatial,train,Baseline,0.24912971,0.23992927,0.009200439,True
+replace_rel_894,403385,spatial,train,Baseline,0.23929295,0.24144965,-0.0021567047,False
+replace_rel_651,314034,spatial,train,Baseline,0.31047454,0.30029464,0.010179907,True
+replace_rel_233,392722,spatial,train,Baseline,0.21627295,0.19772534,0.01854761,True
+replace_att_783,504589,attribute,train,Baseline,0.30956072,0.29909515,0.010465562,True
+replace_rel_1365,349860,spatial,train,Baseline,0.28909403,0.2883766,0.0007174313,True
+replace_rel_37,25393,spatial,train,Baseline,0.23651534,0.2052198,0.031295538,True
+replace_att_507,174004,attribute,train,Baseline,0.2720147,0.21233377,0.05968094,True
+replace_att_463,441586,attribute,train,Baseline,0.25800645,0.24612057,0.011885881,True
+replace_att_603,476258,attribute,train,Baseline,0.31523767,0.25660738,0.058630288,True
+replace_att_317,159458,attribute,train,Baseline,0.17776723,0.17447948,0.0032877475,True
+replace_att_301,11813,attribute,train,Baseline,0.25051075,0.2418125,0.008698255,True
+replace_rel_71,186980,spatial,train,Baseline,0.26128045,0.26626262,-0.0049821734,False
+replace_att_43,134112,attribute,train,Baseline,0.3469234,0.31392336,0.033000052,True
+replace_att_280,572517,attribute,train,Baseline,0.2885999,0.27938804,0.009211868,True
+replace_att_41,429011,attribute,train,Baseline,0.33078843,0.31427348,0.016514957,True
+replace_rel_986,579893,spatial,train,Baseline,0.25243595,0.25091255,0.0015234053,True
+replace_rel_260,338624,spatial,train,Baseline,0.29909387,0.3072637,-0.00816983,False
+replace_att_268,453584,attribute,train,Baseline,0.24898326,0.19117896,0.0578043,True
+replace_att_511,376442,attribute,train,Baseline,0.30957168,0.28114378,0.028427899,True
+replace_att_439,205776,attribute,train,Baseline,0.26020774,0.23487549,0.025332257,True
+replace_att_400,148719,attribute,train,Baseline,0.26519808,0.20603724,0.059160843,True
+replace_att_195,493286,attribute,train,Baseline,0.32126123,0.28979725,0.03146398,True
+replace_att_121,109798,attribute,train,Baseline,0.2809497,0.25601685,0.024932861,True
+replace_att_161,193494,attribute,train,Baseline,0.29557696,0.30897427,-0.013397306,False
+replace_rel_461,211042,spatial,train,Baseline,0.29195368,0.2996513,-0.007697612,False
+replace_att_225,322724,attribute,train,Baseline,0.24454594,0.2002221,0.04432383,True
+replace_att_679,153343,attribute,train,Baseline,0.24147637,0.21106799,0.030408382,True
+replace_att_727,724,attribute,train,Baseline,0.2355344,0.22932431,0.0062100887,True
+replace_rel_1312,263796,spatial,train,Baseline,0.2946245,0.28977382,0.0048506856,True
+replace_rel_107,320664,spatial,train,Baseline,0.28902662,0.29658785,-0.0075612366,False
+replace_rel_36,214200,spatial,train,Baseline,0.39255857,0.392113,0.00044557452,True
+replace_rel_130,329219,spatial,train,Baseline,0.3200851,0.31578928,0.004295826,True
+replace_rel_1162,502732,spatial,train,Baseline,0.29001254,0.29383922,-0.0038266778,False
+replace_att_54,532493,attribute,train,Baseline,0.28207612,0.2755866,0.0064895153,True
+replace_att_502,448076,attribute,train,Baseline,0.2345213,0.17876428,0.055757016,True
+replace_rel_607,99428,spatial,train,Baseline,0.2197349,0.20895703,0.010777876,True
+replace_rel_472,424721,spatial,train,Baseline,0.23766077,0.23931779,-0.001657024,False
+replace_att_635,75456,attribute,train,Baseline,0.25717622,0.23265761,0.024518609,True
+replace_rel_606,475064,spatial,train,Baseline,0.24870518,0.23458612,0.014119059,True
+replace_att_524,284623,attribute,train,Baseline,0.31761953,0.22651578,0.09110375,True
+replace_att_86,334555,attribute,train,Baseline,0.28171444,0.2688284,0.012886047,True
+replace_att_331,378454,attribute,train,Baseline,0.2408617,0.2269398,0.013921902,True
+replace_att_71,323355,attribute,train,Baseline,0.32971835,0.32064474,0.009073615,True
+replace_rel_1401,5060,spatial,train,Baseline,0.30698797,0.30635098,0.00063699484,True
+replace_att_196,384670,attribute,train,Baseline,0.27505168,0.2704626,0.004589081,True
+replace_rel_919,76731,spatial,train,Baseline,0.25927514,0.2539544,0.005320728,True
+replace_rel_241,38048,spatial,train,Baseline,0.30292293,0.30719274,-0.0042698085,False
+replace_att_410,319721,attribute,train,Baseline,0.26553625,0.24442372,0.021112531,True
+replace_rel_1180,130699,spatial,train,Baseline,0.20552638,0.21075624,-0.0052298605,False
+replace_att_115,471869,attribute,train,Baseline,0.27880466,0.23550853,0.04329613,True
+replace_att_397,3845,attribute,train,Baseline,0.30000257,0.28151432,0.018488258,True
+replace_att_132,533206,attribute,train,Baseline,0.27827942,0.26753223,0.010747194,True
+replace_rel_1052,58029,spatial,train,Baseline,0.25776428,0.25888333,-0.0011190474,False
+replace_att_713,410880,attribute,train,Baseline,0.30538774,0.23158242,0.07380532,True
+replace_att_574,176446,attribute,train,Baseline,0.2957824,0.25035167,0.04543072,True
+replace_rel_1237,105264,spatial,train,Baseline,0.14091165,0.14589424,-0.0049825907,False
+replace_att_230,350002,attribute,train,Baseline,0.2634669,0.23874545,0.024721444,True
+replace_rel_1378,517687,spatial,train,Baseline,0.24273083,0.24011646,0.002614364,True
+replace_att_55,227187,attribute,train,Baseline,0.306665,0.27609813,0.030566871,True
+replace_att_535,172547,attribute,train,Baseline,0.22445811,0.19437371,0.030084401,True
+replace_att_294,306700,attribute,train,Baseline,0.29535326,0.273816,0.021537274,True
+replace_att_575,57238,attribute,train,Baseline,0.29273438,0.28387138,0.008863002,True
+replace_rel_1238,13546,spatial,train,Baseline,0.24465218,0.24756756,-0.0029153824,False
+replace_rel_508,98839,spatial,train,Baseline,0.28821936,0.2881481,7.125735e-05,True
+replace_att_103,453860,attribute,train,Baseline,0.21017076,0.21625185,-0.0060810894,False
+replace_rel_1095,360097,spatial,train,Baseline,0.30265278,0.30306378,-0.00041100383,False
+replace_att_677,201072,attribute,train,Baseline,0.29131815,0.25644508,0.03487307,True
+replace_att_639,550322,attribute,train,Baseline,0.2989572,0.252737,0.046220213,True
+replace_att_242,148730,attribute,train,Baseline,0.2616976,0.23853183,0.023165762,True
+replace_rel_159,35963,spatial,train,Baseline,0.26992643,0.26743022,0.0024962127,True
+replace_rel_654,125062,spatial,train,Baseline,0.3041122,0.30137777,0.0027344227,True
+replace_att_199,57597,attribute,train,Baseline,0.26651043,0.26459453,0.0019159019,True
+replace_att_459,131379,attribute,train,Baseline,0.26037022,0.25389192,0.0064783096,True
+replace_rel_1384,480985,spatial,train,Baseline,0.18796241,0.17147116,0.01649125,True
+replace_att_557,32285,attribute,train,Baseline,0.299536,0.29622835,0.0033076406,True
+replace_rel_1151,537506,spatial,train,Baseline,0.3407187,0.3374298,0.003288895,True
+replace_att_680,226592,attribute,train,Baseline,0.31319037,0.21998751,0.09320286,True
+replace_rel_1274,375278,spatial,train,Baseline,0.31619412,0.30452636,0.011667758,True
+replace_att_634,397327,attribute,train,Baseline,0.25638258,0.21738015,0.039002433,True
+replace_rel_788,417285,spatial,train,Baseline,0.27908102,0.27893293,0.00014808774,True
+replace_rel_306,38829,spatial,train,Baseline,0.28172803,0.29563764,-0.013909608,False
+replace_rel_686,113403,spatial,train,Baseline,0.2801878,0.29398388,-0.013796091,False
+replace_rel_1067,348708,spatial,train,Baseline,0.26908532,0.2690637,2.1606684e-05,True
+replace_rel_1373,537153,spatial,train,Baseline,0.20846935,0.21096171,-0.0024923682,False
+replace_rel_1272,36494,spatial,train,Baseline,0.3055061,0.24943696,0.05606915,True
+replace_rel_316,465836,spatial,train,Baseline,0.30672,0.3034552,0.0032647848,True
+replace_rel_54,162035,spatial,train,Baseline,0.27452683,0.27901277,-0.004485935,False
+replace_rel_993,189828,spatial,train,Baseline,0.2730616,0.27949926,-0.0064376593,False
+replace_rel_638,127987,spatial,train,Baseline,0.29880404,0.26869085,0.03011319,True
+replace_rel_1343,33707,spatial,train,Baseline,0.31743857,0.31368664,0.0037519336,True
+replace_rel_866,283520,spatial,train,Baseline,0.22603048,0.22919959,-0.0031691045,False
+replace_att_495,382088,attribute,train,Baseline,0.28068265,0.23231131,0.048371345,True
+replace_att_436,473237,attribute,train,Baseline,0.32037064,0.31481686,0.005553782,True
+replace_rel_1337,119445,spatial,train,Baseline,0.20977482,0.19862925,0.011145577,True
+replace_att_409,426329,attribute,train,Baseline,0.29640204,0.28793705,0.008464992,True
+replace_att_194,174482,attribute,train,Baseline,0.30446237,0.2511159,0.053346485,True
+replace_rel_471,430056,spatial,train,Baseline,0.2754167,0.27570033,-0.0002836287,False
+replace_rel_990,164637,spatial,train,Baseline,0.3092827,0.30460164,0.004681051,True
+replace_rel_950,31050,spatial,train,Baseline,0.27586794,0.2854116,-0.009543657,False
+replace_rel_1229,35197,spatial,train,Baseline,0.29418957,0.2937228,0.00046676397,True
+replace_att_89,163562,attribute,validation,Baseline,0.34183103,0.2934384,0.048392624,True
+replace_att_432,51598,attribute,validation,Baseline,0.2576444,0.25449526,0.003149122,True
+replace_rel_842,281414,spatial,validation,Baseline,0.31134558,0.29854,0.012805581,True
+replace_att_417,34139,attribute,validation,Baseline,0.25835395,0.22416335,0.034190595,True
+replace_att_453,217957,attribute,validation,Baseline,0.27940124,0.22604565,0.05335559,True
+replace_rel_276,450488,spatial,validation,Baseline,0.26055226,0.26706457,-0.006512314,False
+replace_rel_447,459153,spatial,validation,Baseline,0.2935567,0.30002046,-0.006463766,False
+replace_rel_479,521540,spatial,validation,Baseline,0.32312554,0.32042414,0.0027014017,True
+replace_att_248,439715,attribute,validation,Baseline,0.29866084,0.29129502,0.007365823,True
+replace_att_107,459467,attribute,validation,Baseline,0.27869987,0.2568547,0.021845162,True
+replace_rel_964,530099,spatial,validation,Baseline,0.32090405,0.27049375,0.0504103,True
+replace_rel_274,190923,spatial,validation,Baseline,0.23737796,0.24097972,-0.0036017597,False
+replace_att_497,6818,attribute,validation,Baseline,0.18844149,0.1674178,0.02102369,True
+replace_rel_1241,248980,spatial,validation,Baseline,0.2322961,0.2286965,0.003599599,True
+replace_att_577,429281,attribute,validation,Baseline,0.275222,0.27097848,0.004243523,True
+replace_att_669,487583,attribute,validation,Baseline,0.29584077,0.27896488,0.016875893,True
+replace_rel_774,459887,spatial,validation,Baseline,0.28396437,0.2861781,-0.0022137463,False
+replace_att_32,474028,attribute,validation,Baseline,0.25155398,0.23637132,0.015182659,True
+replace_att_300,462629,attribute,validation,Baseline,0.2845952,0.24534601,0.03924918,True
+replace_rel_1170,122046,spatial,validation,Baseline,0.2873758,0.29679653,-0.009420723,False
+replace_att_344,42070,attribute,validation,Baseline,0.23852555,0.21342191,0.025103644,True
+replace_rel_1,322864,spatial,validation,Baseline,0.30271116,0.28649217,0.01621899,True
+replace_rel_691,570539,spatial,validation,Baseline,0.2523073,0.25654894,-0.0042416453,False
+replace_rel_60,284445,spatial,validation,Baseline,0.22711508,0.2187959,0.008319184,True
+replace_att_316,578922,attribute,validation,Baseline,0.33154494,0.25687233,0.07467261,True
+replace_att_381,106235,attribute,validation,Baseline,0.24818766,0.24366593,0.0045217276,True
+replace_rel_874,259690,spatial,validation,Baseline,0.2593571,0.25733775,0.0020193458,True
+replace_rel_1371,402992,spatial,validation,Baseline,0.27348906,0.27358878,-9.971857e-05,False
+replace_att_620,483667,attribute,validation,Baseline,0.2675751,0.2403189,0.02725619,True
+replace_rel_1203,18575,spatial,validation,Baseline,0.26439553,0.27320993,-0.0088143945,False
+replace_att_543,418281,attribute,validation,Baseline,0.3522736,0.31884354,0.03343007,True
+replace_att_84,311180,attribute,validation,Baseline,0.32627672,0.27987596,0.046400756,True
+replace_att_113,99039,attribute,validation,Baseline,0.22196919,0.21372956,0.008239627,True
+replace_rel_245,255749,spatial,validation,Baseline,0.30773717,0.30669925,0.0010379255,True
+replace_att_754,557501,attribute,validation,Baseline,0.3024642,0.29767245,0.0047917366,True
+replace_rel_1327,301867,spatial,validation,Baseline,0.25614583,0.25277928,0.0033665597,True
+replace_rel_220,84477,spatial,validation,Baseline,0.27631608,0.2848147,-0.008498609,False
+replace_att_588,37777,attribute,validation,Baseline,0.21258867,0.17549327,0.037095398,True
+replace_att_499,340175,attribute,validation,Baseline,0.23869452,0.2027258,0.03596872,True
+replace_rel_1088,351823,spatial,validation,Baseline,0.19104806,0.19093157,0.00011648238,True
+replace_att_62,349184,attribute,validation,Baseline,0.28649947,0.2813085,0.0051909685,True
+replace_att_340,461275,attribute,validation,Baseline,0.24278672,0.24654469,-0.0037579685,False
+replace_att_503,332570,spatial,validation,Baseline,0.21445163,0.21294113,0.0015105009,True
+replace_rel_1249,561679,spatial,validation,Baseline,0.24092309,0.24024215,0.00068093836,True
+replace_rel_310,131131,spatial,validation,Baseline,0.3310416,0.32734337,0.0036982298,True
+replace_att_73,458755,attribute,test,Baseline,0.27695987,0.293579,-0.016619146,False
+replace_rel_1181,187144,spatial,test,Baseline,0.279812,0.2563905,0.023421496,True
+replace_att_298,355325,attribute,test,Baseline,0.24848428,0.21813494,0.030349344,True
+replace_att_27,138492,attribute,test,Baseline,0.3328042,0.28178158,0.05102262,True
+replace_rel_429,90284,spatial,test,Baseline,0.25253227,0.23280439,0.019727886,True
+replace_att_473,572678,attribute,test,Baseline,0.24792226,0.21495259,0.03296967,True
+replace_rel_793,74058,spatial,test,Baseline,0.27348396,0.2457245,0.027759463,True
+replace_att_49,176778,attribute,test,Baseline,0.20101368,0.194089,0.006924689,True
+replace_att_68,438862,attribute,test,Baseline,0.29496777,0.27392775,0.021040022,True
+replace_rel_872,173044,spatial,test,Baseline,0.30109048,0.29979533,0.0012951493,True
+replace_att_323,410510,attribute,test,Baseline,0.2610101,0.27735773,-0.016347617,False
+replace_att_527,163257,attribute,test,Baseline,0.28788078,0.26728222,0.02059856,True
+replace_rel_936,30504,spatial,test,Baseline,0.2719778,0.2702239,0.0017539263,True
+replace_rel_1202,263463,spatial,test,Baseline,0.22346641,0.22008175,0.0033846647,True
+replace_rel_920,70158,spatial,test,Baseline,0.280079,0.27575535,0.0043236613,True
+replace_rel_542,448810,spatial,test,Baseline,0.28245082,0.27687275,0.005578071,True
+replace_att_415,53994,attribute,test,Baseline,0.3017535,0.3028205,-0.0010670125,False
+replace_att_648,47828,attribute,test,Baseline,0.28418922,0.24834222,0.03584701,True
+replace_rel_338,465675,spatial,test,Baseline,0.27215043,0.26781172,0.0043387115,True
+replace_rel_401,121506,spatial,test,Baseline,0.24700801,0.24954572,-0.0025377125,False
+replace_rel_81,506656,spatial,test,Baseline,0.227105,0.22404963,0.0030553788,True
+replace_att_338,226111,attribute,test,Baseline,0.31031802,0.29895368,0.011364341,True
+replace_rel_668,520910,spatial,test,Baseline,0.28049496,0.27659658,0.0038983822,True
+replace_rel_896,87875,spatial,test,Baseline,0.33635366,0.32939458,0.0069590807,True
+replace_rel_1211,236412,spatial,test,Baseline,0.25021353,0.2424072,0.007806331,True
+replace_att_525,123131,attribute,test,Baseline,0.25385487,0.2142192,0.039635673,True
+replace_rel_1330,79837,spatial,test,Baseline,0.20012182,0.20371479,-0.003592968,False
+replace_att_78,221291,attribute,test,Baseline,0.21941148,0.2011141,0.018297374,True
+replace_rel_743,545129,spatial,test,Baseline,0.2983433,0.3018338,-0.0034905076,False
+replace_att_149,564127,attribute,test,Baseline,0.29888678,0.26652837,0.032358408,True
+replace_att_672,90108,attribute,test,Baseline,0.2635755,0.20744613,0.056129366,True
+replace_att_520,122745,attribute,test,Baseline,0.3171915,0.2918418,0.025349706,True
+replace_rel_70,494869,spatial,test,Baseline,0.3425064,0.32777914,0.014727265,True
+replace_att_52,340930,attribute,test,Baseline,0.34882057,0.2976839,0.051136672,True
+replace_rel_614,415238,spatial,test,Baseline,0.29916745,0.30121094,-0.0020434856,False
+replace_rel_287,466125,spatial,test,Baseline,0.28081393,0.28323123,-0.0024172962,False
+replace_att_174,383621,attribute,test,Baseline,0.23787996,0.22447366,0.0134063065,True
+replace_att_172,218091,attribute,test,Baseline,0.19085026,0.17797256,0.012877703,True
+replace_rel_1053,1000,spatial,test,Baseline,0.2924501,0.28867522,0.0037748814,True
+replace_rel_386,16958,spatial,test,Baseline,0.3125949,0.30899358,0.0036013126,True
+replace_att_372,569565,attribute,test,Baseline,0.24108796,0.2133448,0.02774316,True
+replace_rel_777,213224,spatial,test,Baseline,0.30503514,0.30729154,-0.0022563934,False
+replace_att_105,143931,attribute,test,Baseline,0.23692061,0.23512574,0.0017948747,True
+replace_att_260,24021,attribute,test,Baseline,0.27515456,0.26308548,0.012069076,True
+replace_att_544,49269,attribute,test,Baseline,0.2962036,0.2668413,0.02936232,True
+replace_rel_655,104782,spatial,train,Hard Negative,0.038531035,-0.023630679,0.062161714,True
+replace_att_282,476415,attribute,train,Hard Negative,0.42721468,0.24887003,0.17834465,True
+replace_att_451,545826,attribute,train,Hard Negative,0.10037969,-0.055978805,0.1563585,True
+replace_rel_381,144784,spatial,train,Hard Negative,0.18445638,0.030009806,0.15444657,True
+replace_att_233,357978,attribute,train,Hard Negative,0.4715428,0.30005446,0.17148834,True
+replace_rel_1020,286994,spatial,train,Hard Negative,0.30450767,0.26440015,0.04010752,True
+replace_rel_191,279541,spatial,train,Hard Negative,0.2053258,0.18104365,0.024282143,True
+replace_att_60,551439,attribute,train,Hard Negative,0.5353682,0.25150618,0.28386202,True
+replace_rel_409,311303,spatial,train,Hard Negative,0.24176759,0.22688852,0.014879063,True
+replace_att_554,58636,attribute,train,Hard Negative,0.43160835,0.31671968,0.11488867,True
+replace_rel_343,115898,spatial,train,Hard Negative,0.43801302,0.33828717,0.09972584,True
+replace_rel_432,109916,spatial,train,Hard Negative,0.17123713,0.060502425,0.1107347,True
+replace_att_718,785,attribute,train,Hard Negative,0.56971025,0.39605844,0.17365181,True
+replace_att_237,384350,attribute,train,Hard Negative,0.4087843,0.22953884,0.17924546,True
+replace_att_171,166391,attribute,train,Hard Negative,0.5559779,0.39364833,0.16232955,True
+replace_att_657,227765,attribute,train,Hard Negative,0.27097467,0.14029181,0.13068286,True
+replace_att_465,203317,attribute,train,Hard Negative,0.17126682,0.03070119,0.14056563,True
+replace_att_564,105014,attribute,train,Hard Negative,0.2531339,0.16776085,0.085373044,True
+replace_rel_1381,121031,spatial,train,Hard Negative,0.5511683,0.4249745,0.12619382,True
+replace_rel_643,366141,spatial,train,Hard Negative,0.11395705,0.024455383,0.089501664,True
+replace_rel_1123,520264,spatial,train,Hard Negative,0.077210784,0.047679543,0.02953124,True
+replace_att_515,336309,attribute,train,Hard Negative,0.66472304,0.44889536,0.21582767,True
+replace_rel_922,331817,spatial,train,Hard Negative,0.07316662,0.020889685,0.05227694,True
+replace_rel_443,371677,spatial,train,Hard Negative,0.12558317,0.13528444,-0.009701267,False
+replace_rel_1141,56344,spatial,train,Hard Negative,0.32132873,0.24157141,0.07975732,True
+replace_rel_23,352584,spatial,train,Hard Negative,0.28361905,0.29868028,-0.0150612295,False
+replace_att_375,163057,attribute,train,Hard Negative,0.2788503,0.18490833,0.09394196,True
+replace_att_205,361268,attribute,train,Hard Negative,0.4163112,0.25155875,0.16475245,True
+replace_att_715,10977,attribute,train,Hard Negative,0.41615874,0.21194133,0.2042174,True
+replace_rel_141,127955,spatial,train,Hard Negative,0.55212164,0.36027992,0.19184172,True
+replace_att_467,580757,attribute,train,Hard Negative,0.57611394,0.26784784,0.3082661,True
+replace_rel_1143,318080,spatial,train,Hard Negative,0.34691772,0.3182815,0.028636217,True
+replace_att_110,430875,attribute,train,Hard Negative,0.5927729,0.4534415,0.1393314,True
+replace_att_16,446522,attribute,train,Hard Negative,0.533313,0.38265976,0.15065321,True
+replace_rel_10,398237,spatial,train,Hard Negative,0.27106604,0.1876378,0.083428234,True
+replace_att_719,560266,attribute,train,Hard Negative,0.7271774,0.42352736,0.30365002,True
+replace_rel_79,368940,spatial,train,Hard Negative,0.37834346,0.31822512,0.060118347,True
+replace_rel_624,184791,spatial,train,Hard Negative,0.2893509,0.24975444,0.039596453,True
+replace_rel_390,151662,spatial,train,Hard Negative,0.39248198,0.3709458,0.021536171,True
+replace_rel_1111,118921,spatial,train,Hard Negative,0.52043736,0.49121383,0.029223531,True
+replace_att_491,191013,attribute,train,Hard Negative,0.30646726,0.1642535,0.14221376,True
+replace_rel_368,126226,spatial,train,Hard Negative,0.46840203,0.4557341,0.012667924,True
+replace_att_371,165257,attribute,train,Hard Negative,0.20918268,0.030352443,0.17883024,True
+replace_att_631,472046,attribute,train,Hard Negative,0.16533184,0.08932982,0.076002024,True
+replace_att_146,260470,attribute,train,Hard Negative,0.21231334,0.10856706,0.10374628,True
+replace_rel_1233,17436,spatial,train,Hard Negative,0.07389364,-0.11178219,0.18567583,True
+replace_att_112,579818,attribute,train,Hard Negative,0.33864278,0.22461106,0.11403172,True
+replace_att_444,452122,attribute,train,Hard Negative,0.5182793,0.3170703,0.20120901,True
+replace_rel_868,284282,spatial,train,Hard Negative,-0.09835443,-0.13747925,0.039124817,True
+replace_rel_269,410428,spatial,train,Hard Negative,0.4882859,0.43183434,0.05645156,True
+replace_rel_678,409475,spatial,train,Hard Negative,0.5621471,0.55743074,0.0047163367,True
+replace_rel_924,341719,spatial,train,Hard Negative,0.32460263,0.2790728,0.045529842,True
+replace_att_231,95843,attribute,train,Hard Negative,0.7114464,0.4181186,0.2933278,True
+replace_rel_1034,205542,spatial,train,Hard Negative,0.21722522,0.14916487,0.06806035,True
+replace_rel_1367,181859,spatial,train,Hard Negative,0.6991006,0.53930056,0.15980005,True
+replace_rel_1224,370042,spatial,train,Hard Negative,0.14773285,0.019196674,0.12853618,True
+replace_att_64,153299,spatial,train,Hard Negative,0.14337388,0.105885535,0.03748834,True
+replace_att_77,578489,attribute,train,Hard Negative,0.4358233,0.32961643,0.106206864,True
+replace_att_513,225532,attribute,train,Hard Negative,0.3730312,0.24218947,0.13084173,True
+replace_att_501,501523,attribute,train,Hard Negative,0.5416592,0.32749552,0.21416366,True
+replace_att_703,96493,attribute,train,Hard Negative,0.44740283,0.077770874,0.36963195,True
+replace_att_167,443303,attribute,train,Hard Negative,0.5972643,0.27180365,0.32546064,True
+replace_rel_1291,134882,spatial,train,Hard Negative,0.40259075,0.36087784,0.04171291,True
+replace_att_460,33638,attribute,train,Hard Negative,0.24468644,0.18102032,0.06366612,True
+replace_att_209,111951,attribute,train,Hard Negative,0.04622601,-0.062103048,0.10832906,True
+replace_rel_1110,25560,spatial,train,Hard Negative,0.50135636,0.45918155,0.042174816,True
+replace_rel_1016,64462,spatial,train,Hard Negative,0.3781841,0.3316251,0.046559006,True
+replace_att_751,16228,attribute,train,Hard Negative,0.4749175,0.2571124,0.21780509,True
+replace_rel_515,100582,spatial,train,Hard Negative,0.45258236,0.27880445,0.17377791,True
+replace_att_187,274687,attribute,train,Hard Negative,0.2840245,0.10924195,0.17478256,True
+replace_att_30,456394,attribute,train,Hard Negative,0.5276391,0.35845238,0.16918671,True
+replace_att_83,281447,attribute,train,Hard Negative,0.24384265,0.10413236,0.13971028,True
+replace_att_464,251065,attribute,train,Hard Negative,0.29364467,0.13859165,0.15505302,True
+replace_att_142,168458,attribute,train,Hard Negative,0.6765532,0.49818146,0.17837173,True
+replace_att_169,544519,attribute,train,Hard Negative,0.58105224,0.44481778,0.13623446,True
+replace_att_229,284991,attribute,train,Hard Negative,0.6779491,0.35661405,0.32133502,True
+replace_rel_1064,530854,spatial,train,Hard Negative,0.19374627,0.16375887,0.029987395,True
+replace_att_458,334006,attribute,train,Hard Negative,0.5226106,0.21595298,0.3066576,True
+replace_att_717,485802,attribute,train,Hard Negative,0.50628287,0.30907184,0.19721103,True
+replace_att_321,232563,attribute,train,Hard Negative,0.56992006,0.34640425,0.22351581,True
+replace_rel_527,562121,spatial,train,Hard Negative,0.46088433,0.4374898,0.023394525,True
+replace_rel_464,379800,spatial,train,Hard Negative,0.41441995,0.41479364,-0.00037369132,False
+replace_att_387,21167,attribute,train,Hard Negative,0.10683466,-0.034198135,0.14103279,True
+replace_rel_1266,21503,spatial,train,Hard Negative,-0.17835973,-0.21828248,0.039922744,True
+replace_rel_519,378605,spatial,train,Hard Negative,0.3153267,0.27907956,0.036247134,True
+replace_rel_299,370677,spatial,train,Hard Negative,0.38927132,0.36573285,0.02353847,True
+replace_att_116,177935,attribute,train,Hard Negative,0.5412619,0.25059336,0.29066855,True
+replace_att_661,559842,attribute,train,Hard Negative,0.38394707,0.14816383,0.23578325,True
+replace_att_56,67180,attribute,train,Hard Negative,0.31672144,0.16127571,0.15544572,True
+replace_att_546,268996,attribute,train,Hard Negative,0.42228353,0.19423564,0.22804789,True
+replace_rel_209,253742,spatial,train,Hard Negative,0.49279594,0.41007012,0.08272582,True
+replace_rel_427,153529,spatial,train,Hard Negative,0.4707924,0.42360663,0.04718578,True
+replace_att_219,300842,attribute,train,Hard Negative,0.49585807,0.15968902,0.33616906,True
+replace_rel_579,561366,spatial,train,Hard Negative,0.56391597,0.47383314,0.090082824,True
+replace_att_337,189436,attribute,train,Hard Negative,0.69400203,0.3444267,0.34957534,True
+replace_rel_380,481404,spatial,train,Hard Negative,0.20367374,0.010791004,0.19288273,True
+replace_rel_644,39551,spatial,train,Hard Negative,0.4598254,0.45109147,0.008733928,True
+replace_rel_1174,94336,spatial,train,Hard Negative,0.6294403,0.4767942,0.1526461,True
+replace_rel_996,232489,spatial,train,Hard Negative,0.45438898,0.35366982,0.100719154,True
+replace_att_266,232684,attribute,train,Hard Negative,0.38945416,0.17777619,0.21167797,True
+replace_att_386,236784,attribute,train,Hard Negative,0.34773758,0.22886999,0.11886759,True
+replace_att_124,155179,attribute,train,Hard Negative,0.53610486,0.17187324,0.36423162,True
+replace_rel_257,405249,spatial,train,Hard Negative,0.35635182,0.33453727,0.021814555,True
+replace_rel_1099,314182,spatial,train,Hard Negative,0.051537216,0.0011638105,0.050373405,True
+replace_att_11,512194,attribute,train,Hard Negative,0.21579778,0.06341115,0.15238664,True
+replace_rel_1335,474167,spatial,train,Hard Negative,0.13623154,0.10745524,0.028776303,True
+replace_rel_177,226130,spatial,train,Hard Negative,0.45619714,0.45605305,0.00014409423,True
+replace_att_29,102356,attribute,train,Hard Negative,0.5679822,0.10786115,0.46012104,True
+replace_rel_856,414034,spatial,train,Hard Negative,0.19023272,0.053147256,0.13708547,True
+replace_rel_1165,9483,spatial,train,Hard Negative,0.45092997,0.35766748,0.09326249,True
+replace_rel_894,403385,spatial,train,Hard Negative,0.30690944,0.1937106,0.11319885,True
+replace_rel_651,314034,spatial,train,Hard Negative,0.6491016,0.57720536,0.071896255,True
+replace_rel_233,392722,spatial,train,Hard Negative,0.23973468,0.11264648,0.12708819,True
+replace_att_783,504589,attribute,train,Hard Negative,0.39006963,0.18364868,0.20642096,True
+replace_rel_1365,349860,spatial,train,Hard Negative,0.44517207,0.3781488,0.06702328,True
+replace_rel_37,25393,spatial,train,Hard Negative,0.19625348,-0.0002680272,0.1965215,True
+replace_att_507,174004,attribute,train,Hard Negative,0.5423223,0.21171355,0.33060873,True
+replace_att_463,441586,attribute,train,Hard Negative,0.2529344,0.14304668,0.10988772,True
+replace_att_603,476258,attribute,train,Hard Negative,0.38196257,0.026862562,0.3551,True
+replace_att_317,159458,attribute,train,Hard Negative,0.037296146,-0.020411685,0.05770783,True
+replace_att_301,11813,attribute,train,Hard Negative,0.22660367,0.11523771,0.11136596,True
+replace_rel_71,186980,spatial,train,Hard Negative,0.2064143,0.1760647,0.030349597,True
+replace_att_43,134112,attribute,train,Hard Negative,0.5720136,0.40609196,0.16592166,True
+replace_att_280,572517,attribute,train,Hard Negative,0.2737828,0.2223581,0.051424697,True
+replace_att_41,429011,attribute,train,Hard Negative,0.2179408,0.086686686,0.13125412,True
+replace_rel_986,579893,spatial,train,Hard Negative,0.2804096,0.19806325,0.08234635,True
+replace_rel_260,338624,spatial,train,Hard Negative,0.5586823,0.51930016,0.03938216,True
+replace_att_268,453584,attribute,train,Hard Negative,0.38914603,0.17189336,0.21725267,True
+replace_att_511,376442,attribute,train,Hard Negative,0.5310846,0.3786741,0.1524105,True
+replace_att_439,205776,attribute,train,Hard Negative,0.4481004,0.37057045,0.07752994,True
+replace_att_400,148719,attribute,train,Hard Negative,0.43734133,0.06074515,0.37659618,True
+replace_att_195,493286,attribute,train,Hard Negative,0.38906565,0.2049863,0.18407935,True
+replace_att_121,109798,attribute,train,Hard Negative,0.39047933,0.2488205,0.14165883,True
+replace_att_161,193494,attribute,train,Hard Negative,0.4806474,0.37365073,0.106996655,True
+replace_rel_461,211042,spatial,train,Hard Negative,0.5219369,0.5209122,0.001024723,True
+replace_att_225,322724,attribute,train,Hard Negative,0.26757133,0.07717789,0.19039345,True
+replace_att_679,153343,attribute,train,Hard Negative,0.08971152,-0.022006437,0.111717954,True
+replace_att_727,724,attribute,train,Hard Negative,0.116413824,-1.5243888e-05,0.11642907,True
+replace_rel_1312,263796,spatial,train,Hard Negative,0.6544045,0.62070197,0.033702552,True
+replace_rel_107,320664,spatial,train,Hard Negative,0.436978,0.30691752,0.1300605,True
+replace_rel_36,214200,spatial,train,Hard Negative,0.6390085,0.6412406,-0.0022320747,False
+replace_rel_130,329219,spatial,train,Hard Negative,0.28902015,0.2059779,0.08304225,True
+replace_rel_1162,502732,spatial,train,Hard Negative,0.2857001,0.26151192,0.02418819,True
+replace_att_54,532493,attribute,train,Hard Negative,0.5027345,0.34631017,0.15642431,True
+replace_att_502,448076,attribute,train,Hard Negative,0.367373,-0.0004144162,0.36778742,True
+replace_rel_607,99428,spatial,train,Hard Negative,0.08591361,-0.034320593,0.12023421,True
+replace_rel_472,424721,spatial,train,Hard Negative,0.5023916,0.32403138,0.1783602,True
+replace_att_635,75456,attribute,train,Hard Negative,0.4744646,0.28745613,0.18700847,True
+replace_rel_606,475064,spatial,train,Hard Negative,0.2112362,0.15646923,0.054766968,True
+replace_att_524,284623,attribute,train,Hard Negative,0.5455771,0.26979932,0.2757778,True
+replace_att_86,334555,attribute,train,Hard Negative,0.4343372,0.18339461,0.2509426,True
+replace_att_331,378454,attribute,train,Hard Negative,0.29427484,0.13728234,0.1569925,True
+replace_att_71,323355,attribute,train,Hard Negative,0.5643178,0.3882889,0.17602894,True
+replace_rel_1401,5060,spatial,train,Hard Negative,0.30292016,0.25263137,0.050288796,True
+replace_att_196,384670,attribute,train,Hard Negative,0.4618936,0.29158852,0.17030507,True
+replace_rel_919,76731,spatial,train,Hard Negative,0.08497587,-0.05393231,0.13890818,True
+replace_rel_241,38048,spatial,train,Hard Negative,0.25635552,0.20118225,0.055173278,True
+replace_att_410,319721,attribute,train,Hard Negative,0.3725866,0.25607264,0.11651397,True
+replace_rel_1180,130699,spatial,train,Hard Negative,0.114919245,0.07479648,0.040122762,True
+replace_att_115,471869,attribute,train,Hard Negative,0.5585041,0.18039799,0.37810612,True
+replace_att_397,3845,attribute,train,Hard Negative,0.5481393,0.39080498,0.1573343,True
+replace_att_132,533206,attribute,train,Hard Negative,0.18175685,0.069945425,0.11181143,True
+replace_rel_1052,58029,spatial,train,Hard Negative,0.36721212,0.27622843,0.09098369,True
+replace_att_713,410880,attribute,train,Hard Negative,0.49642283,0.075706854,0.420716,True
+replace_att_574,176446,attribute,train,Hard Negative,0.35080925,0.105754495,0.24505475,True
+replace_rel_1237,105264,spatial,train,Hard Negative,0.13565989,0.0074734986,0.12818639,True
+replace_att_230,350002,attribute,train,Hard Negative,0.23149519,0.032617018,0.19887817,True
+replace_rel_1378,517687,spatial,train,Hard Negative,0.4155802,0.3792991,0.03628111,True
+replace_att_55,227187,attribute,train,Hard Negative,0.4433378,0.3087889,0.1345489,True
+replace_att_535,172547,attribute,train,Hard Negative,0.19695355,0.013521135,0.18343242,True
+replace_att_294,306700,attribute,train,Hard Negative,0.5905961,0.4583425,0.13225359,True
+replace_att_575,57238,attribute,train,Hard Negative,0.23561314,0.08307272,0.15254042,True
+replace_rel_1238,13546,spatial,train,Hard Negative,-0.01427561,-0.041692495,0.027416885,True
+replace_rel_508,98839,spatial,train,Hard Negative,0.46209386,0.35261047,0.10948339,True
+replace_att_103,453860,attribute,train,Hard Negative,0.197691,0.08949573,0.10819526,True
+replace_rel_1095,360097,spatial,train,Hard Negative,0.13068955,0.1088697,0.021819845,True
+replace_att_677,201072,attribute,train,Hard Negative,0.67931414,0.43886185,0.24045229,True
+replace_att_639,550322,attribute,train,Hard Negative,0.2757278,0.0062880367,0.26943976,True
+replace_att_242,148730,attribute,train,Hard Negative,0.31281322,0.17147747,0.14133576,True
+replace_rel_159,35963,spatial,train,Hard Negative,-2.989173e-05,-0.087741226,0.087711334,True
+replace_rel_654,125062,spatial,train,Hard Negative,0.6576396,0.6338378,0.023801804,True
+replace_att_199,57597,attribute,train,Hard Negative,0.3207859,0.2144346,0.106351316,True
+replace_att_459,131379,attribute,train,Hard Negative,0.44035137,0.31660956,0.123741806,True
+replace_rel_1384,480985,spatial,train,Hard Negative,0.43420053,0.30106187,0.13313866,True
+replace_att_557,32285,attribute,train,Hard Negative,0.43588686,0.35334668,0.082540184,True
+replace_rel_1151,537506,spatial,train,Hard Negative,0.36075807,0.2813588,0.07939926,True
+replace_att_680,226592,attribute,train,Hard Negative,0.6941328,0.47181857,0.22231424,True
+replace_rel_1274,375278,spatial,train,Hard Negative,0.39110017,0.27789688,0.11320329,True
+replace_att_634,397327,attribute,train,Hard Negative,0.2961773,0.086146116,0.21003118,True
+replace_rel_788,417285,spatial,train,Hard Negative,0.24107197,0.20432323,0.036748737,True
+replace_rel_306,38829,spatial,train,Hard Negative,0.36033845,0.29271758,0.06762087,True
+replace_rel_686,113403,spatial,train,Hard Negative,0.31521726,0.2651966,0.050020665,True
+replace_rel_1067,348708,spatial,train,Hard Negative,0.40977225,0.35961998,0.050152272,True
+replace_rel_1373,537153,spatial,train,Hard Negative,-0.08935119,-0.16675217,0.07740098,True
+replace_rel_1272,36494,spatial,train,Hard Negative,0.337143,0.1794281,0.1577149,True
+replace_rel_316,465836,spatial,train,Hard Negative,0.56144977,0.5625488,-0.00109905,False
+replace_rel_54,162035,spatial,train,Hard Negative,0.4899459,0.4231503,0.06679559,True
+replace_rel_993,189828,spatial,train,Hard Negative,0.3264729,0.29235956,0.034113348,True
+replace_rel_638,127987,spatial,train,Hard Negative,0.36658174,0.17199072,0.19459102,True
+replace_rel_1343,33707,spatial,train,Hard Negative,0.31626853,0.25216782,0.06410071,True
+replace_rel_866,283520,spatial,train,Hard Negative,-0.041707262,-0.08869812,0.046990857,True
+replace_att_495,382088,attribute,train,Hard Negative,0.3601446,0.0940332,0.26611137,True
+replace_att_436,473237,attribute,train,Hard Negative,0.53441775,0.34523258,0.18918517,True
+replace_rel_1337,119445,spatial,train,Hard Negative,0.36855444,0.22405156,0.14450288,True
+replace_att_409,426329,attribute,train,Hard Negative,0.3057857,0.25687867,0.04890701,True
+replace_att_194,174482,attribute,train,Hard Negative,0.57756937,0.34476495,0.23280442,True
+replace_rel_471,430056,spatial,train,Hard Negative,0.25148848,0.111399814,0.14008866,True
+replace_rel_990,164637,spatial,train,Hard Negative,0.26062754,0.24372144,0.016906098,True
+replace_rel_950,31050,spatial,train,Hard Negative,0.52296895,0.4783042,0.04466474,True
+replace_rel_1229,35197,spatial,train,Hard Negative,0.3282549,0.30964303,0.018611878,True
+replace_att_89,163562,attribute,validation,Hard Negative,0.5871682,0.41533208,0.17183614,True
+replace_att_432,51598,attribute,validation,Hard Negative,-0.06815949,-0.04569596,-0.02246353,False
+replace_rel_842,281414,spatial,validation,Hard Negative,0.19093394,0.11173163,0.07920231,True
+replace_att_417,34139,attribute,validation,Hard Negative,0.36150947,0.26087445,0.10063502,True
+replace_att_453,217957,attribute,validation,Hard Negative,0.48179173,0.3135056,0.16828614,True
+replace_rel_276,450488,spatial,validation,Hard Negative,0.12957372,0.1115154,0.018058315,True
+replace_rel_447,459153,spatial,validation,Hard Negative,0.34005558,0.33089,0.009165585,True
+replace_rel_479,521540,spatial,validation,Hard Negative,0.548919,0.4992025,0.049716532,True
+replace_att_248,439715,attribute,validation,Hard Negative,0.3097634,0.27181998,0.037943423,True
+replace_att_107,459467,attribute,validation,Hard Negative,0.25384837,0.24396417,0.009884208,True
+replace_rel_964,530099,spatial,validation,Hard Negative,0.46495754,0.37450626,0.09045127,True
+replace_rel_274,190923,spatial,validation,Hard Negative,0.1035047,0.09164639,0.011858314,True
+replace_att_497,6818,attribute,validation,Hard Negative,-0.088963866,-0.13828975,0.049325883,True
+replace_rel_1241,248980,spatial,validation,Hard Negative,0.36195135,0.29864612,0.06330523,True
+replace_att_577,429281,attribute,validation,Hard Negative,0.484676,0.40223062,0.08244538,True
+replace_att_669,487583,attribute,validation,Hard Negative,0.28000003,0.19819137,0.08180866,True
+replace_rel_774,459887,spatial,validation,Hard Negative,0.45177722,0.41417605,0.037601173,True
+replace_att_32,474028,attribute,validation,Hard Negative,0.34930843,0.2792243,0.070084125,True
+replace_att_300,462629,attribute,validation,Hard Negative,0.2066645,-0.012571633,0.21923614,True
+replace_rel_1170,122046,spatial,validation,Hard Negative,0.21774608,0.18133706,0.03640902,True
+replace_att_344,42070,attribute,validation,Hard Negative,0.32796934,0.2547984,0.07317093,True
+replace_rel_1,322864,spatial,validation,Hard Negative,0.548328,0.4790139,0.06931409,True
+replace_rel_691,570539,spatial,validation,Hard Negative,0.100887194,0.0884746,0.012412593,True
+replace_rel_60,284445,spatial,validation,Hard Negative,0.38214126,0.3594628,0.022678465,True
+replace_att_316,578922,attribute,validation,Hard Negative,0.5342531,0.11045484,0.42379826,True
+replace_att_381,106235,attribute,validation,Hard Negative,0.491722,0.305201,0.186521,True
+replace_rel_874,259690,spatial,validation,Hard Negative,0.19521706,0.09750424,0.097712815,True
+replace_rel_1371,402992,spatial,validation,Hard Negative,0.55931437,0.5283935,0.030920863,True
+replace_att_620,483667,attribute,validation,Hard Negative,0.54960036,0.42174327,0.12785709,True
+replace_rel_1203,18575,spatial,validation,Hard Negative,0.4195252,0.38597608,0.03354913,True
+replace_att_543,418281,attribute,validation,Hard Negative,0.2747271,0.13229686,0.14243025,True
+replace_att_84,311180,attribute,validation,Hard Negative,0.45578587,0.23520765,0.22057822,True
+replace_att_113,99039,attribute,validation,Hard Negative,0.20822978,0.1918141,0.016415685,True
+replace_rel_245,255749,spatial,validation,Hard Negative,0.6902164,0.6900549,0.00016152859,True
+replace_att_754,557501,attribute,validation,Hard Negative,0.42999536,0.40850967,0.021485686,True
+replace_rel_1327,301867,spatial,validation,Hard Negative,0.047811955,0.015366837,0.032445118,True
+replace_rel_220,84477,spatial,validation,Hard Negative,0.32921332,0.3020768,0.027136534,True
+replace_att_588,37777,attribute,validation,Hard Negative,0.19466825,0.050683193,0.14398506,True
+replace_att_499,340175,attribute,validation,Hard Negative,0.34285825,0.18432188,0.15853637,True
+replace_rel_1088,351823,spatial,validation,Hard Negative,0.22763799,0.19138327,0.03625472,True
+replace_att_62,349184,attribute,validation,Hard Negative,0.070468605,0.18772903,-0.11726043,False
+replace_att_340,461275,attribute,validation,Hard Negative,-0.045076504,0.07896058,-0.12403709,False
+replace_att_503,332570,spatial,validation,Hard Negative,0.090544455,0.0857625,0.004781954,True
+replace_rel_1249,561679,spatial,validation,Hard Negative,0.16169256,0.13817711,0.023515448,True
+replace_rel_310,131131,spatial,validation,Hard Negative,0.6239089,0.6153171,0.008591771,True
+replace_att_73,458755,attribute,test,Hard Negative,0.4694496,0.5059462,-0.03649661,False
+replace_rel_1181,187144,spatial,test,Hard Negative,0.42533934,0.3752878,0.05005154,True
+replace_att_298,355325,attribute,test,Hard Negative,0.27901572,0.20085105,0.07816467,True
+replace_att_27,138492,attribute,test,Hard Negative,0.5420353,0.5124954,0.029539883,True
+replace_rel_429,90284,spatial,test,Hard Negative,0.31356946,0.20800386,0.10556559,True
+replace_att_473,572678,attribute,test,Hard Negative,0.39176744,0.3025975,0.08916995,True
+replace_rel_793,74058,spatial,test,Hard Negative,0.11600374,0.09425525,0.021748483,True
+replace_att_49,176778,attribute,test,Hard Negative,0.19369033,0.072941504,0.120748825,True
+replace_att_68,438862,attribute,test,Hard Negative,0.43034998,0.37672108,0.05362889,True
+replace_rel_872,173044,spatial,test,Hard Negative,0.6080439,0.60738075,0.0006631613,True
+replace_att_323,410510,attribute,test,Hard Negative,0.4728135,0.55257475,-0.07976127,False
+replace_att_527,163257,attribute,test,Hard Negative,0.21406129,0.28677183,-0.072710544,False
+replace_rel_936,30504,spatial,test,Hard Negative,0.3089457,0.23190719,0.0770385,True
+replace_rel_1202,263463,spatial,test,Hard Negative,0.23340294,0.31906834,-0.085665405,False
+replace_rel_920,70158,spatial,test,Hard Negative,0.38916194,0.3795131,0.00964883,True
+replace_rel_542,448810,spatial,test,Hard Negative,0.32929766,0.30527696,0.024020702,True
+replace_att_415,53994,attribute,test,Hard Negative,0.37660927,0.43458605,-0.057976782,False
+replace_att_648,47828,attribute,test,Hard Negative,0.586843,0.4559073,0.13093573,True
+replace_rel_338,465675,spatial,test,Hard Negative,0.35722712,0.33843523,0.018791884,True
+replace_rel_401,121506,spatial,test,Hard Negative,0.13431881,0.10012813,0.034190685,True
+replace_rel_81,506656,spatial,test,Hard Negative,0.061790302,0.048433393,0.013356909,True
+replace_att_338,226111,attribute,test,Hard Negative,0.56623757,0.5110171,0.055220485,True
+replace_rel_668,520910,spatial,test,Hard Negative,0.027905911,-0.006983787,0.034889698,True
+replace_rel_896,87875,spatial,test,Hard Negative,0.23638022,0.23866706,-0.0022868365,False
+replace_rel_1211,236412,spatial,test,Hard Negative,0.21581694,0.16822419,0.04759276,True
+replace_att_525,123131,attribute,test,Hard Negative,0.46242356,0.3436215,0.11880207,True
+replace_rel_1330,79837,spatial,test,Hard Negative,0.324531,0.32999927,-0.005468279,False
+replace_att_78,221291,attribute,test,Hard Negative,0.046527535,-0.004218966,0.0507465,True
+replace_rel_743,545129,spatial,test,Hard Negative,0.35895973,0.3117651,0.04719463,True
+replace_att_149,564127,attribute,test,Hard Negative,0.2997021,0.24740872,0.05229339,True
+replace_att_672,90108,attribute,test,Hard Negative,0.4526893,0.2539032,0.19878608,True
+replace_att_520,122745,attribute,test,Hard Negative,0.3401886,0.2283856,0.111802995,True
+replace_rel_70,494869,spatial,test,Hard Negative,0.31767046,0.25739634,0.060274124,True
+replace_att_52,340930,attribute,test,Hard Negative,0.18522795,0.22037098,-0.035143033,False
+replace_rel_614,415238,spatial,test,Hard Negative,0.31930873,0.31301537,0.0062933564,True
+replace_rel_287,466125,spatial,test,Hard Negative,0.44131958,0.40348345,0.037836134,True
+replace_att_174,383621,attribute,test,Hard Negative,0.40935022,0.26200515,0.14734507,True
+replace_att_172,218091,attribute,test,Hard Negative,0.08935488,0.080043145,0.009311736,True
+replace_rel_1053,1000,spatial,test,Hard Negative,0.29371312,0.30554876,-0.011835635,False
+replace_rel_386,16958,spatial,test,Hard Negative,0.23019218,0.23179498,-0.0016027987,False
+replace_att_372,569565,attribute,test,Hard Negative,0.29318416,0.26318046,0.030003697,True
+replace_rel_777,213224,spatial,test,Hard Negative,0.3161077,0.2878496,0.028258085,True
+replace_att_105,143931,attribute,test,Hard Negative,0.4473873,0.3657742,0.08161309,True
+replace_att_260,24021,attribute,test,Hard Negative,0.41662845,0.3191423,0.09748614,True
+replace_att_544,49269,attribute,test,Hard Negative,0.22752097,0.12243581,0.105085164,True
+replace_rel_655,104782,spatial,train,Random Negative,0.3408485,0.32885462,0.011993885,True
+replace_att_282,476415,attribute,train,Random Negative,0.3681002,0.39177853,-0.023678333,False
+replace_att_451,545826,attribute,train,Random Negative,0.39156932,0.36053777,0.031031549,True
+replace_rel_381,144784,spatial,train,Random Negative,0.4810549,0.4862442,-0.0051892996,False
+replace_att_233,357978,attribute,train,Random Negative,0.49572462,0.46630025,0.02942437,True
+replace_rel_1020,286994,spatial,train,Random Negative,0.46131772,0.45642066,0.004897058,True
+replace_rel_191,279541,spatial,train,Random Negative,0.42953703,0.43069357,-0.0011565387,False
+replace_att_60,551439,attribute,train,Random Negative,0.50699586,0.44636202,0.06063384,True
+replace_rel_409,311303,spatial,train,Random Negative,0.5218696,0.5131504,0.008719206,True
+replace_att_554,58636,attribute,train,Random Negative,0.5073314,0.50394857,0.003382802,True
+replace_rel_343,115898,spatial,train,Random Negative,0.45522994,0.45684195,-0.0016120076,False
+replace_rel_432,109916,spatial,train,Random Negative,0.50681317,0.49916118,0.0076519847,True
+replace_att_718,785,attribute,train,Random Negative,0.49616456,0.45240292,0.04376164,True
+replace_att_237,384350,attribute,train,Random Negative,0.4408015,0.3835321,0.057269394,True
+replace_att_171,166391,attribute,train,Random Negative,0.50345445,0.45426178,0.049192667,True
+replace_att_657,227765,attribute,train,Random Negative,0.39265168,0.39220172,0.00044995546,True
+replace_att_465,203317,attribute,train,Random Negative,0.4968323,0.47019172,0.026640594,True
+replace_att_564,105014,attribute,train,Random Negative,0.39716852,0.37247247,0.024696052,True
+replace_rel_1381,121031,spatial,train,Random Negative,0.551824,0.54033655,0.011487424,True
+replace_rel_643,366141,spatial,train,Random Negative,0.3240497,0.3321101,-0.008060396,False
+replace_rel_1123,520264,spatial,train,Random Negative,0.4962957,0.49437028,0.0019254088,True
+replace_att_515,336309,attribute,train,Random Negative,0.50891924,0.4749408,0.033978432,True
+replace_rel_922,331817,spatial,train,Random Negative,0.40839833,0.3954385,0.012959838,True
+replace_rel_443,371677,spatial,train,Random Negative,0.3624247,0.3668155,-0.004390806,False
+replace_rel_1141,56344,spatial,train,Random Negative,0.4802744,0.47593796,0.0043364465,True
+replace_rel_23,352584,spatial,train,Random Negative,0.4593734,0.46419662,-0.004823208,False
+replace_att_375,163057,attribute,train,Random Negative,0.54322255,0.5265211,0.01670146,True
+replace_att_205,361268,attribute,train,Random Negative,0.43889982,0.4247101,0.01418972,True
+replace_att_715,10977,attribute,train,Random Negative,0.46039456,0.38553858,0.07485598,True
+replace_rel_141,127955,spatial,train,Random Negative,0.49875534,0.49314594,0.005609393,True
+replace_att_467,580757,attribute,train,Random Negative,0.5390138,0.4259053,0.113108516,True
+replace_rel_1143,318080,spatial,train,Random Negative,0.48461962,0.49180952,-0.0071898997,False
+replace_att_110,430875,attribute,train,Random Negative,0.56010306,0.4962418,0.06386125,True
+replace_att_16,446522,attribute,train,Random Negative,0.5426684,0.54093397,0.0017344356,True
+replace_rel_10,398237,spatial,train,Random Negative,0.44416076,0.43353444,0.010626316,True
+replace_att_719,560266,attribute,train,Random Negative,0.49470544,0.4187599,0.07594553,True
+replace_rel_79,368940,spatial,train,Random Negative,0.46504965,0.4636466,0.0014030635,True
+replace_rel_624,184791,spatial,train,Random Negative,0.48824567,0.4939777,-0.0057320297,False
+replace_rel_390,151662,spatial,train,Random Negative,0.5041385,0.50943863,-0.0053001046,False
+replace_rel_1111,118921,spatial,train,Random Negative,0.4724636,0.47183192,0.00063169,True
+replace_att_491,191013,attribute,train,Random Negative,0.45835805,0.41067535,0.047682703,True
+replace_rel_368,126226,spatial,train,Random Negative,0.5139369,0.5192305,-0.0052936077,False
+replace_att_371,165257,attribute,train,Random Negative,0.44708717,0.38545454,0.061632633,True
+replace_att_631,472046,attribute,train,Random Negative,0.3587259,0.35209706,0.006628841,True
+replace_att_146,260470,attribute,train,Random Negative,0.42795473,0.4164015,0.011553228,True
+replace_rel_1233,17436,spatial,train,Random Negative,0.397604,0.35496745,0.042636544,True
+replace_att_112,579818,attribute,train,Random Negative,0.43272138,0.39140165,0.041319728,True
+replace_att_444,452122,attribute,train,Random Negative,0.4679352,0.41600046,0.05193475,True
+replace_rel_868,284282,spatial,train,Random Negative,0.47764984,0.46744293,0.010206908,True
+replace_rel_269,410428,spatial,train,Random Negative,0.46651682,0.47814026,-0.011623442,False
+replace_rel_678,409475,spatial,train,Random Negative,0.5146109,0.5105394,0.004071474,True
+replace_rel_924,341719,spatial,train,Random Negative,0.38746357,0.38874707,-0.0012834966,False
+replace_att_231,95843,attribute,train,Random Negative,0.49604717,0.38978395,0.10626322,True
+replace_rel_1034,205542,spatial,train,Random Negative,0.4836207,0.47277153,0.010849178,True
+replace_rel_1367,181859,spatial,train,Random Negative,0.5362918,0.520268,0.016023755,True
+replace_rel_1224,370042,spatial,train,Random Negative,0.43258092,0.35645196,0.07612896,True
+replace_att_64,153299,spatial,train,Random Negative,0.48962408,0.4848044,0.004819691,True
+replace_att_77,578489,attribute,train,Random Negative,0.5367694,0.53265893,0.0041104555,True
+replace_att_513,225532,attribute,train,Random Negative,0.432747,0.42871135,0.0040356517,True
+replace_att_501,501523,attribute,train,Random Negative,0.58682644,0.44818768,0.13863876,True
+replace_att_703,96493,attribute,train,Random Negative,0.45316663,0.45465022,-0.0014835894,False
+replace_att_167,443303,attribute,train,Random Negative,0.5563018,0.50770074,0.04860103,True
+replace_rel_1291,134882,spatial,train,Random Negative,0.5419222,0.53842235,0.0034998655,True
+replace_att_460,33638,attribute,train,Random Negative,0.41393173,0.43151468,-0.017582953,False
+replace_att_209,111951,attribute,train,Random Negative,0.3501906,0.33479488,0.015395731,True
+replace_rel_1110,25560,spatial,train,Random Negative,0.5510889,0.5418568,0.009232104,True
+replace_rel_1016,64462,spatial,train,Random Negative,0.4919451,0.48878878,0.0031563044,True
+replace_att_751,16228,attribute,train,Random Negative,0.5075054,0.4881875,0.019317925,True
+replace_rel_515,100582,spatial,train,Random Negative,0.41791725,0.39362273,0.024294525,True
+replace_att_187,274687,attribute,train,Random Negative,0.5098384,0.38941586,0.12042254,True
+replace_att_30,456394,attribute,train,Random Negative,0.46039188,0.3698015,0.09059039,True
+replace_att_83,281447,attribute,train,Random Negative,0.40666902,0.35951215,0.04715687,True
+replace_att_464,251065,attribute,train,Random Negative,0.45894724,0.40104342,0.057903826,True
+replace_att_142,168458,attribute,train,Random Negative,0.6055052,0.56224316,0.043262064,True
+replace_att_169,544519,attribute,train,Random Negative,0.53033507,0.4874373,0.04289776,True
+replace_att_229,284991,attribute,train,Random Negative,0.5284749,0.4115359,0.11693904,True
+replace_rel_1064,530854,spatial,train,Random Negative,0.42518455,0.42567968,-0.0004951358,False
+replace_att_458,334006,attribute,train,Random Negative,0.47088465,0.38354158,0.08734307,True
+replace_att_717,485802,attribute,train,Random Negative,0.50466186,0.45541036,0.049251497,True
+replace_att_321,232563,attribute,train,Random Negative,0.5062382,0.43852022,0.067718,True
+replace_rel_527,562121,spatial,train,Random Negative,0.5096345,0.5115507,-0.0019162297,False
+replace_rel_464,379800,spatial,train,Random Negative,0.47128326,0.47349763,-0.0022143722,False
+replace_att_387,21167,attribute,train,Random Negative,0.3595069,0.34527302,0.014233887,True
+replace_rel_1266,21503,spatial,train,Random Negative,0.32312214,0.34054667,-0.017424524,False
+replace_rel_519,378605,spatial,train,Random Negative,0.49625006,0.48403636,0.012213707,True
+replace_rel_299,370677,spatial,train,Random Negative,0.49388552,0.48318052,0.010704994,True
+replace_att_116,177935,attribute,train,Random Negative,0.4505239,0.3959275,0.054596424,True
+replace_att_661,559842,attribute,train,Random Negative,0.4602964,0.38188598,0.07841042,True
+replace_att_56,67180,attribute,train,Random Negative,0.43214527,0.45909584,-0.026950568,False
+replace_att_546,268996,attribute,train,Random Negative,0.48495388,0.41587692,0.069076955,True
+replace_rel_209,253742,spatial,train,Random Negative,0.58563864,0.5735503,0.012088358,True
+replace_rel_427,153529,spatial,train,Random Negative,0.4233033,0.42963174,-0.0063284338,False
+replace_att_219,300842,attribute,train,Random Negative,0.5257162,0.46463788,0.06107831,True
+replace_rel_579,561366,spatial,train,Random Negative,0.5251004,0.52701557,-0.0019151568,False
+replace_att_337,189436,attribute,train,Random Negative,0.49137068,0.4441738,0.047196865,True
+replace_rel_380,481404,spatial,train,Random Negative,0.36574835,0.28674632,0.07900202,True
+replace_rel_644,39551,spatial,train,Random Negative,0.41716677,0.41455948,0.002607286,True
+replace_rel_1174,94336,spatial,train,Random Negative,0.5352284,0.5275479,0.0076804757,True
+replace_rel_996,232489,spatial,train,Random Negative,0.46177626,0.46057382,0.0012024343,True
+replace_att_266,232684,attribute,train,Random Negative,0.49766088,0.45710343,0.040557444,True
+replace_att_386,236784,attribute,train,Random Negative,0.52118015,0.48201728,0.039162874,True
+replace_att_124,155179,attribute,train,Random Negative,0.42597038,0.3766613,0.049309075,True
+replace_rel_257,405249,spatial,train,Random Negative,0.44463164,0.44891888,-0.004287243,False
+replace_rel_1099,314182,spatial,train,Random Negative,0.38291025,0.39458957,-0.0116793215,False
+replace_att_11,512194,attribute,train,Random Negative,0.44958985,0.4277186,0.021871239,True
+replace_rel_1335,474167,spatial,train,Random Negative,0.41018325,0.41528016,-0.0050969124,False
+replace_rel_177,226130,spatial,train,Random Negative,0.4279419,0.43858021,-0.010638326,False
+replace_att_29,102356,attribute,train,Random Negative,0.5424003,0.4369165,0.1054838,True
+replace_rel_856,414034,spatial,train,Random Negative,0.48392966,0.47340488,0.01052478,True
+replace_rel_1165,9483,spatial,train,Random Negative,0.3983565,0.37539083,0.02296567,True
+replace_rel_894,403385,spatial,train,Random Negative,0.40803325,0.40622157,0.0018116832,True
+replace_rel_651,314034,spatial,train,Random Negative,0.5210021,0.49682897,0.02417314,True
+replace_rel_233,392722,spatial,train,Random Negative,0.35411832,0.31899953,0.03511879,True
+replace_att_783,504589,attribute,train,Random Negative,0.48840347,0.47306526,0.015338212,True
+replace_rel_1365,349860,spatial,train,Random Negative,0.4892317,0.48826778,0.0009639263,True
+replace_rel_37,25393,spatial,train,Random Negative,0.40025532,0.3374635,0.062791824,True
+replace_att_507,174004,attribute,train,Random Negative,0.4514386,0.35612148,0.095317125,True
+replace_att_463,441586,attribute,train,Random Negative,0.40195695,0.3747696,0.027187347,True
+replace_att_603,476258,attribute,train,Random Negative,0.50536907,0.40203866,0.1033304,True
+replace_att_317,159458,attribute,train,Random Negative,0.31974438,0.31280452,0.006939858,True
+replace_att_301,11813,attribute,train,Random Negative,0.39579386,0.3933798,0.0024140477,True
+replace_rel_71,186980,spatial,train,Random Negative,0.47210532,0.47108513,0.0010201931,True
+replace_att_43,134112,attribute,train,Random Negative,0.5753214,0.51178545,0.06353593,True
+replace_att_280,572517,attribute,train,Random Negative,0.49781722,0.47964418,0.018173039,True
+replace_att_41,429011,attribute,train,Random Negative,0.52069604,0.48705322,0.03364283,True
+replace_rel_986,579893,spatial,train,Random Negative,0.41632393,0.4152048,0.0011191368,True
+replace_rel_260,338624,spatial,train,Random Negative,0.487512,0.5016323,-0.014120281,False
+replace_att_268,453584,attribute,train,Random Negative,0.44095087,0.33927852,0.10167235,True
+replace_att_511,376442,attribute,train,Random Negative,0.5280173,0.4783191,0.049698174,True
+replace_att_439,205776,attribute,train,Random Negative,0.43864036,0.39736235,0.041278005,True
+replace_att_400,148719,attribute,train,Random Negative,0.42264128,0.32939562,0.093245655,True
+replace_att_195,493286,attribute,train,Random Negative,0.53995883,0.5078008,0.032158017,True
+replace_att_121,109798,attribute,train,Random Negative,0.46330667,0.42675185,0.036554813,True
+replace_att_161,193494,attribute,train,Random Negative,0.5053958,0.53597337,-0.03057754,False
+replace_rel_461,211042,spatial,train,Random Negative,0.48871905,0.5012287,-0.012509644,False
+replace_att_225,322724,attribute,train,Random Negative,0.40963614,0.3417963,0.06783983,True
+replace_att_679,153343,attribute,train,Random Negative,0.38261062,0.33631587,0.04629475,True
+replace_att_727,724,attribute,train,Random Negative,0.4001795,0.38958192,0.010597587,True
+replace_rel_1312,263796,spatial,train,Random Negative,0.4821648,0.47419548,0.00796932,True
+replace_rel_107,320664,spatial,train,Random Negative,0.49025357,0.503168,-0.012914419,False
+replace_rel_36,214200,spatial,train,Random Negative,0.65254074,0.6507689,0.0017718673,True
+replace_rel_130,329219,spatial,train,Random Negative,0.5255157,0.5115391,0.013976574,True
+replace_rel_1162,502732,spatial,train,Random Negative,0.47486788,0.48112732,-0.0062594414,False
+replace_att_54,532493,attribute,train,Random Negative,0.47038627,0.4569289,0.013457358,True
+replace_att_502,448076,attribute,train,Random Negative,0.38297778,0.28170997,0.101267815,True
+replace_rel_607,99428,spatial,train,Random Negative,0.36679018,0.34593773,0.020852447,True
+replace_rel_472,424721,spatial,train,Random Negative,0.40810746,0.4163349,-0.008227438,False
+replace_att_635,75456,attribute,train,Random Negative,0.4289125,0.38966817,0.039244324,True
+replace_rel_606,475064,spatial,train,Random Negative,0.39822346,0.37200192,0.026221544,True
+replace_att_524,284623,attribute,train,Random Negative,0.53783005,0.36379153,0.17403853,True
+replace_att_86,334555,attribute,train,Random Negative,0.475806,0.4446409,0.031165093,True
+replace_att_331,378454,attribute,train,Random Negative,0.39267924,0.36362755,0.029051691,True
+replace_att_71,323355,attribute,train,Random Negative,0.5308429,0.52136254,0.009480357,True
+replace_rel_1401,5060,spatial,train,Random Negative,0.5342351,0.5303395,0.0038956404,True
+replace_att_196,384670,attribute,train,Random Negative,0.42545974,0.42011267,0.005347073,True
+replace_rel_919,76731,spatial,train,Random Negative,0.40425867,0.38760388,0.01665479,True
+replace_rel_241,38048,spatial,train,Random Negative,0.5081206,0.5103359,-0.0022153258,False
+replace_att_410,319721,attribute,train,Random Negative,0.41599375,0.3878356,0.028158158,True
+replace_rel_1180,130699,spatial,train,Random Negative,0.35062885,0.3597349,-0.00910604,False
+replace_att_115,471869,attribute,train,Random Negative,0.4780177,0.39426148,0.08375621,True
+replace_att_397,3845,attribute,train,Random Negative,0.52422726,0.4911334,0.03309387,True
+replace_att_132,533206,attribute,train,Random Negative,0.4641968,0.4415466,0.022650212,True
+replace_rel_1052,58029,spatial,train,Random Negative,0.4573961,0.4626649,-0.005268812,False
+replace_att_713,410880,attribute,train,Random Negative,0.5075856,0.38853022,0.11905536,True
+replace_att_574,176446,attribute,train,Random Negative,0.4765817,0.40157953,0.07500216,True
+replace_rel_1237,105264,spatial,train,Random Negative,0.27034086,0.27477896,-0.0044381022,False
+replace_att_230,350002,attribute,train,Random Negative,0.47402582,0.4103726,0.0636532,True
+replace_rel_1378,517687,spatial,train,Random Negative,0.39707845,0.38983762,0.007240832,True
+replace_att_55,227187,attribute,train,Random Negative,0.51044995,0.44942385,0.061026096,True
+replace_att_535,172547,attribute,train,Random Negative,0.37104928,0.32270852,0.048340768,True
+replace_att_294,306700,attribute,train,Random Negative,0.49563473,0.4633924,0.032242328,True
+replace_att_575,57238,attribute,train,Random Negative,0.4854235,0.47479922,0.0106242895,True
+replace_rel_1238,13546,spatial,train,Random Negative,0.40327674,0.40719694,-0.0039201975,False
+replace_rel_508,98839,spatial,train,Random Negative,0.48170528,0.4771437,0.0045615733,True
+replace_att_103,453860,attribute,train,Random Negative,0.3343411,0.33670333,-0.0023622215,False
+replace_rel_1095,360097,spatial,train,Random Negative,0.46329764,0.46268976,0.00060787797,True
+replace_att_677,201072,attribute,train,Random Negative,0.48080382,0.4203955,0.060408324,True
+replace_att_639,550322,attribute,train,Random Negative,0.50679034,0.42670813,0.08008221,True
+replace_att_242,148730,attribute,train,Random Negative,0.43160433,0.3941375,0.037466824,True
+replace_rel_159,35963,spatial,train,Random Negative,0.44957364,0.4456572,0.0039164424,True
+replace_rel_654,125062,spatial,train,Random Negative,0.5045973,0.49648726,0.008110046,True
+replace_att_199,57597,attribute,train,Random Negative,0.42692357,0.42980373,-0.002880156,False
+replace_att_459,131379,attribute,train,Random Negative,0.41949737,0.4092486,0.01024878,True
+replace_rel_1384,480985,spatial,train,Random Negative,0.3298303,0.29520744,0.034622848,True
+replace_att_557,32285,attribute,train,Random Negative,0.5016285,0.5015835,4.5001507e-05,True
+replace_rel_1151,537506,spatial,train,Random Negative,0.55413854,0.5467906,0.0073479414,True
+replace_att_680,226592,attribute,train,Random Negative,0.53628105,0.38622296,0.15005809,True
+replace_rel_1274,375278,spatial,train,Random Negative,0.51544476,0.4907289,0.02471584,True
+replace_att_634,397327,attribute,train,Random Negative,0.44700402,0.3871304,0.05987361,True
+replace_rel_788,417285,spatial,train,Random Negative,0.45904619,0.4611286,-0.0020824075,False
+replace_rel_306,38829,spatial,train,Random Negative,0.45124257,0.4687156,-0.017473042,False
+replace_rel_686,113403,spatial,train,Random Negative,0.4933359,0.51840156,-0.02506566,False
+replace_rel_1067,348708,spatial,train,Random Negative,0.4525134,0.4450751,0.007438302,True
+replace_rel_1373,537153,spatial,train,Random Negative,0.3307615,0.33137786,-0.00061637163,False
+replace_rel_1272,36494,spatial,train,Random Negative,0.47112602,0.38597643,0.085149586,True
+replace_rel_316,465836,spatial,train,Random Negative,0.52343225,0.52003413,0.0033981204,True
+replace_rel_54,162035,spatial,train,Random Negative,0.45367074,0.46189114,-0.008220404,False
+replace_rel_993,189828,spatial,train,Random Negative,0.44729322,0.4585018,-0.011208564,False
+replace_rel_638,127987,spatial,train,Random Negative,0.45019644,0.40837574,0.041820705,True
+replace_rel_1343,33707,spatial,train,Random Negative,0.50589323,0.49829048,0.0076027513,True
+replace_rel_866,283520,spatial,train,Random Negative,0.37040272,0.37616533,-0.005762607,False
+replace_att_495,382088,attribute,train,Random Negative,0.47317967,0.3835543,0.08962536,True
+replace_att_436,473237,attribute,train,Random Negative,0.53166413,0.51561195,0.016052186,True
+replace_rel_1337,119445,spatial,train,Random Negative,0.377227,0.35799062,0.019236386,True
+replace_att_409,426329,attribute,train,Random Negative,0.5044463,0.48182034,0.022625983,True
+replace_att_194,174482,attribute,train,Random Negative,0.52082944,0.42268437,0.09814507,True
+replace_rel_471,430056,spatial,train,Random Negative,0.46190387,0.45816815,0.003735721,True
+replace_rel_990,164637,spatial,train,Random Negative,0.5390812,0.52412367,0.014957547,True
+replace_rel_950,31050,spatial,train,Random Negative,0.481502,0.49807444,-0.016572446,False
+replace_rel_1229,35197,spatial,train,Random Negative,0.49075264,0.4876685,0.0030841231,True
+replace_att_89,163562,attribute,validation,Random Negative,0.5564369,0.4809338,0.07550311,True
+replace_att_432,51598,attribute,validation,Random Negative,0.4346238,0.42819077,0.00643304,True
+replace_rel_842,281414,spatial,validation,Random Negative,0.47062284,0.44974333,0.020879507,True
+replace_att_417,34139,attribute,validation,Random Negative,0.41893944,0.36173922,0.057200223,True
+replace_att_453,217957,attribute,validation,Random Negative,0.44604862,0.35252866,0.093519956,True
+replace_rel_276,450488,spatial,validation,Random Negative,0.4360109,0.44669563,-0.010684729,False
+replace_rel_447,459153,spatial,validation,Random Negative,0.48001093,0.49078858,-0.010777652,False
+replace_rel_479,521540,spatial,validation,Random Negative,0.5243257,0.5187261,0.005599618,True
+replace_att_248,439715,attribute,validation,Random Negative,0.48630926,0.47392678,0.0123824775,True
+replace_att_107,459467,attribute,validation,Random Negative,0.48442376,0.4450431,0.03938067,True
+replace_rel_964,530099,spatial,validation,Random Negative,0.534196,0.45142573,0.08277029,True
+replace_rel_274,190923,spatial,validation,Random Negative,0.39005035,0.39643678,-0.006386429,False
+replace_att_497,6818,attribute,validation,Random Negative,0.29991433,0.26622188,0.03369245,True
+replace_rel_1241,248980,spatial,validation,Random Negative,0.39526504,0.3922909,0.0029741526,True
+replace_att_577,429281,attribute,validation,Random Negative,0.43952298,0.43250793,0.0070150495,True
+replace_att_669,487583,attribute,validation,Random Negative,0.49863267,0.45885167,0.039781004,True
+replace_rel_774,459887,spatial,validation,Random Negative,0.42689905,0.43323642,-0.0063373744,False
+replace_att_32,474028,attribute,validation,Random Negative,0.40794536,0.39091554,0.017029822,True
+replace_att_300,462629,attribute,validation,Random Negative,0.44761115,0.37089908,0.07671207,True
+replace_rel_1170,122046,spatial,validation,Random Negative,0.46824542,0.4844401,-0.016194671,False
+replace_att_344,42070,attribute,validation,Random Negative,0.41254595,0.36769742,0.04484853,True
+replace_rel_1,322864,spatial,validation,Random Negative,0.49946845,0.4723577,0.027110755,True
+replace_rel_691,570539,spatial,validation,Random Negative,0.39569092,0.40075606,-0.005065143,False
+replace_rel_60,284445,spatial,validation,Random Negative,0.3893586,0.3752482,0.014110416,True
+replace_att_316,578922,attribute,validation,Random Negative,0.55934954,0.43365324,0.1256963,True
+replace_att_381,106235,attribute,validation,Random Negative,0.4403684,0.4318409,0.008527517,True
+replace_rel_874,259690,spatial,validation,Random Negative,0.39373696,0.39055163,0.0031853318,True
+replace_rel_1371,402992,spatial,validation,Random Negative,0.46350992,0.4634905,1.9431114e-05,True
+replace_att_620,483667,attribute,validation,Random Negative,0.45167863,0.40173167,0.049946964,True
+replace_rel_1203,18575,spatial,validation,Random Negative,0.45800036,0.47359073,-0.01559037,False
+replace_att_543,418281,attribute,validation,Random Negative,0.5974115,0.53885216,0.058559358,True
+replace_att_84,311180,attribute,validation,Random Negative,0.5311137,0.44378448,0.08732921,True
+replace_att_113,99039,attribute,validation,Random Negative,0.35432333,0.3339677,0.020355642,True
+replace_rel_245,255749,spatial,validation,Random Negative,0.5160948,0.51603866,5.6147575e-05,True
+replace_att_754,557501,attribute,validation,Random Negative,0.49015933,0.4831919,0.0069674253,True
+replace_rel_1327,301867,spatial,validation,Random Negative,0.3978421,0.3915193,0.006322801,True
+replace_rel_220,84477,spatial,validation,Random Negative,0.45932025,0.47214922,-0.012828976,False
+replace_att_588,37777,attribute,validation,Random Negative,0.34263986,0.27967474,0.062965125,True
+replace_att_499,340175,attribute,validation,Random Negative,0.4184457,0.36342433,0.055021375,True
+replace_rel_1088,351823,spatial,validation,Random Negative,0.31294155,0.31171986,0.0012216866,True
+replace_att_62,349184,attribute,validation,Random Negative,0.45583734,0.44944453,0.006392807,True
+replace_att_340,461275,attribute,validation,Random Negative,0.40060747,0.41204363,-0.011436164,False
+replace_att_503,332570,spatial,validation,Random Negative,0.30806538,0.3059884,0.0020769835,True
+replace_rel_1249,561679,spatial,validation,Random Negative,0.43040898,0.4247654,0.0056435764,True
+replace_rel_310,131131,spatial,validation,Random Negative,0.54548943,0.5374237,0.00806576,True
+replace_att_73,458755,attribute,test,Random Negative,0.435499,0.45784447,-0.022345454,False
+replace_rel_1181,187144,spatial,test,Random Negative,0.4636022,0.41760135,0.04600084,True
+replace_att_298,355325,attribute,test,Random Negative,0.43062854,0.37301758,0.05761096,True
+replace_att_27,138492,attribute,test,Random Negative,0.5517883,0.47066182,0.08112645,True
+replace_rel_429,90284,spatial,test,Random Negative,0.40647364,0.370883,0.03559065,True
+replace_att_473,572678,attribute,test,Random Negative,0.4427806,0.38100225,0.061778367,True
+replace_rel_793,74058,spatial,test,Random Negative,0.39491498,0.34005457,0.054860413,True
+replace_att_49,176778,attribute,test,Random Negative,0.3578524,0.34999365,0.007858753,True
+replace_att_68,438862,attribute,test,Random Negative,0.49494088,0.45436662,0.040574253,True
+replace_rel_872,173044,spatial,test,Random Negative,0.50342405,0.5014337,0.001990378,True
+replace_att_323,410510,attribute,test,Random Negative,0.43832904,0.4729836,-0.034654558,False
+replace_att_527,163257,attribute,test,Random Negative,0.46252882,0.4371022,0.025426626,True
+replace_rel_936,30504,spatial,test,Random Negative,0.4561898,0.4503917,0.0057981014,True
+replace_rel_1202,263463,spatial,test,Random Negative,0.34906113,0.3441177,0.0049434304,True
+replace_rel_920,70158,spatial,test,Random Negative,0.46273053,0.45720333,0.0055271983,True
+replace_rel_542,448810,spatial,test,Random Negative,0.45981103,0.4481951,0.011615932,True
+replace_att_415,53994,attribute,test,Random Negative,0.5186289,0.5217054,-0.0030764937,False
+replace_att_648,47828,attribute,test,Random Negative,0.48834315,0.4300834,0.058259755,True
+replace_rel_338,465675,spatial,test,Random Negative,0.4511118,0.44050553,0.010606259,True
+replace_rel_401,121506,spatial,test,Random Negative,0.40339968,0.4104929,-0.007093221,False
+replace_rel_81,506656,spatial,test,Random Negative,0.3517666,0.342744,0.0090225935,True
+replace_att_338,226111,attribute,test,Random Negative,0.5447045,0.5204065,0.024298012,True
+replace_rel_668,520910,spatial,test,Random Negative,0.46064824,0.44541773,0.015230507,True
+replace_rel_896,87875,spatial,test,Random Negative,0.56111306,0.546491,0.014622033,True
+replace_rel_1211,236412,spatial,test,Random Negative,0.4067922,0.39760923,0.00918296,True
+replace_att_525,123131,attribute,test,Random Negative,0.41807038,0.35470736,0.063363016,True
+replace_rel_1330,79837,spatial,test,Random Negative,0.3449118,0.35271037,-0.0077985525,False
+replace_att_78,221291,attribute,test,Random Negative,0.36827525,0.3370612,0.031214058,True
+replace_rel_743,545129,spatial,test,Random Negative,0.49099055,0.49362773,-0.0026371777,False
+replace_att_149,564127,attribute,test,Random Negative,0.5044854,0.4479727,0.056512713,True
+replace_att_672,90108,attribute,test,Random Negative,0.46700644,0.36496675,0.102039695,True
+replace_att_520,122745,attribute,test,Random Negative,0.539768,0.50723207,0.03253591,True
+replace_rel_70,494869,spatial,test,Random Negative,0.5492792,0.52186036,0.027418852,True
+replace_att_52,340930,attribute,test,Random Negative,0.578637,0.4990197,0.07961729,True
+replace_rel_614,415238,spatial,test,Random Negative,0.5027192,0.50336313,-0.000643909,False
+replace_rel_287,466125,spatial,test,Random Negative,0.43925476,0.43621957,0.0030351877,True
+replace_att_174,383621,attribute,test,Random Negative,0.41638425,0.38760954,0.028774709,True
+replace_att_172,218091,attribute,test,Random Negative,0.33859783,0.3171397,0.021458149,True
+replace_rel_1053,1000,spatial,test,Random Negative,0.46640515,0.45980328,0.00660187,True
+replace_rel_386,16958,spatial,test,Random Negative,0.5445002,0.5332932,0.0112069845,True
+replace_att_372,569565,attribute,test,Random Negative,0.37898317,0.33171582,0.047267348,True
+replace_rel_777,213224,spatial,test,Random Negative,0.51915073,0.5209358,-0.0017850399,False
+replace_att_105,143931,attribute,test,Random Negative,0.41942322,0.41475928,0.0046639442,True
+replace_att_260,24021,attribute,test,Random Negative,0.4307791,0.41795182,0.012827277,True
+replace_att_544,49269,attribute,test,Random Negative,0.48127484,0.44304496,0.038229883,True

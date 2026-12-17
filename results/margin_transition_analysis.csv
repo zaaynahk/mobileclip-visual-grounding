@@ -1,0 +1,5 @@
+transition,examples,baseline_margin,hard_negative_margin,random_negative_margin,mean_margin_change
+Both correct,30,0.019207578,0.067477554,0.033441264,0.048269972
+Both incorrect,4,-0.009406686,-0.044925734,-0.016968764,-0.03551905
+Corrected by hard training,5,-0.002549079,0.030754577,-0.0018248319,0.033303656
+Incorrect after hard training,6,0.014909196,-0.03487404,0.023736373,-0.04978324

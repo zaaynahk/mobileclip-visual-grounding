@@ -1,0 +1,28 @@
+model,split,category,examples,correct,accuracy,mean_margin
+Baseline,train,overall,210,165,78.57142857142857,0.015299714
+Baseline,train,attribute,107,102,95.32710280373831,0.027099589
+Baseline,train,spatial,103,63,61.165048543689316,0.003041587
+Baseline,validation,overall,45,35,77.77777777777779,0.013786793
+Baseline,validation,attribute,23,22,95.65217391304348,0.024512494
+Baseline,validation,spatial,22,13,59.09090909090909,0.0025735619
+Baseline,test,overall,45,36,80.0,0.013673565
+Baseline,test,attribute,23,20,86.95652173913044,0.021575788
+Baseline,test,spatial,22,16,72.72727272727273,0.0054121497
+Hard Negative,train,overall,210,205,97.61904761904762,0.13175726
+Hard Negative,train,attribute,107,107,100.0,0.19119242
+Hard Negative,train,spatial,103,98,95.14563106796116,0.07001398
+Hard Negative,validation,overall,45,42,93.33333333333333,0.06750546
+Hard Negative,validation,attribute,23,20,86.95652173913044,0.097500116
+Hard Negative,validation,spatial,22,22,100.0,0.036147397
+Hard Negative,test,overall,45,35,77.77777777777779,0.03975894
+Hard Negative,test,attribute,23,18,78.26086956521739,0.055591132
+Hard Negative,test,spatial,22,17,77.27272727272727,0.023207096
+Random Negative,train,overall,210,163,77.61904761904762,0.026570622
+Random Negative,train,attribute,107,100,93.45794392523365,0.04605069
+Random Negative,train,spatial,103,63,61.165048543689316,0.006334044
+Random Negative,validation,overall,45,36,80.0,0.023777671
+Random Negative,validation,attribute,23,22,95.65217391304348,0.042340178
+Random Negative,validation,spatial,22,14,63.63636363636363,0.004371414
+Random Negative,test,overall,45,37,82.22222222222221,0.023747932
+Random Negative,test,attribute,23,20,86.95652173913044,0.035450462
+Random Negative,test,spatial,22,17,77.27272727272727,0.011513468

@@ -1,0 +1,4 @@
+caption,type,similarity
+Two cats are lying on a pink couch.,Correct,0.28867406
+Two cats are lying on a blue couch.,Hard negative,0.26240963
+An airplane is flying in the sky.,Easy negative,0.017021855

@@ -1,0 +1,4 @@
+comparison,wins,losses,accuracy_difference_pp,CI_lower,CI_upper,p_value
+Hard Negative vs Baseline,5,6,-2.2222222222222223,-15.555555555555555,13.333333333333334,1.0
+Random Negative vs Baseline,1,0,2.2222222222222223,0.0,6.666666666666667,1.0
+Hard Negative vs Random Negative,4,6,-4.444444444444445,-17.77777777777778,8.88888888888889,0.75390625
